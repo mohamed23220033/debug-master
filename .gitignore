@@ -1,0 +1,16 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets / env
+.env
+.env.*
+
+# Dependencies / build output if someone uses the repo as a project root
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
